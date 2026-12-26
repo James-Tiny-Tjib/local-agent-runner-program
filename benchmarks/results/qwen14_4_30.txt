@@ -1,0 +1,1 @@
+Cold    | Total:  51.17s | Load:   6.76s | Speed:   1.98 tok/s | Cached: 0

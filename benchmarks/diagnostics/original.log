@@ -1,0 +1,34 @@
+ollama-1  | time=2026-12-23T08:19:45.122Z level=INFO source=llama_server.go:580 msg="starting llama-server" cmd="/usr/lib/ollama/llama-server --model /root/.ollama/models/blobs/sha256-7282a1791062c250b306c8b8c97c77cd130046898d3ac4c1ab3ccaa76fa721f0 --port 45465 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --flash-attn auto -b 512 -ub 512 -ngl 30 --context-shift --keep 4"
+ollama-1  | load_backend: loaded CPU backend from /usr/lib/ollama/libggml-cpu-alderlake.so
+ollama-1  | load_backend: loaded CUDA backend from /usr/lib/ollama/cuda_v13/libggml-cuda.so
+ollama-1  | cmn  common_param: system_info: n_threads = 16 (n_threads_batch = 16) / 16 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | REPACK = 1 | CUDA : ARCHS = 750,800,860,870,890,900,1000,1030,1100,1200,1210 | USE_GRAPHS = 1 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16,f8_e4m3-f8_e4m3 | NATIVE_FP8 = 1 | BLACKWELL_NATIVE_FP4 = 1 | 
+ollama-1  | load_tensors: offloading output layer to GPU
+ollama-1  | load_tensors: offloading 29 repeating layers to GPU
+ollama-1  | load_tensors: offloaded 30/41 layers to GPU
+ollama-1  | load_tensors:   CPU_Mapped model buffer size =  1516.60 MiB
+ollama-1  | load_tensors:        CUDA0 model buffer size =  3965.14 MiB
+ollama-1  | llama_context:  CUDA_Host  output buffer size =     0.58 MiB
+ollama-1  | llama_kv_cache:        CPU KV buffer size =   176.00 MiB
+ollama-1  | llama_kv_cache:      CUDA0 KV buffer size =   464.00 MiB
+ollama-1  | sched_reserve:      CUDA0 compute buffer size =   172.09 MiB
+ollama-1  | sched_reserve:  CUDA_Host compute buffer size =    54.02 MiB
+ollama-1  | sched_reserve: graph (pp bs=512, tg bs=1): nodes = 1409 / 1409, splits = 145 / 24, input objects = 4 / 4, input tensors = 9 / 9
+ollama-1  | cmn          init: llama threadpool init, n_threads = 16
+ollama-1  | slot print_timing: id  0 | task 0 | prompt eval time =     973.39 ms /    20 tokens (   48.67 ms per token,    20.55 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 0 |        eval time =   91320.92 ms /    84 tokens ( 1100.25 ms per token,     0.91 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 0 |    graphs reused =         83
+ollama-1  | slot print_timing: id  0 | task 85 | prompt eval time =     813.68 ms /     1 tokens (  813.68 ms per token,     1.23 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 85 |        eval time =   67529.59 ms /    84 tokens (  813.61 ms per token,     1.23 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 85 |    graphs reused =        167
+ollama-1  | slot print_timing: id  0 | task 170 | prompt eval time =     604.58 ms /     1 tokens (  604.58 ms per token,     1.65 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 170 |        eval time =   57547.62 ms /    84 tokens (  693.34 ms per token,     1.44 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 170 |    graphs reused =        251
+ollama-1  | slot print_timing: id  0 | task 255 | prompt eval time =     659.77 ms /     1 tokens (  659.77 ms per token,     1.52 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 255 |        eval time =   63611.09 ms /    84 tokens (  766.40 ms per token,     1.30 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 255 |    graphs reused =        335
+ollama-1  | slot print_timing: id  0 | task 340 | prompt eval time =     665.00 ms /     1 tokens (  665.00 ms per token,     1.50 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 340 |        eval time =   61309.57 ms /    84 tokens (  738.67 ms per token,     1.35 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 340 |    graphs reused =        419
+ollama-1  | slot print_timing: id  0 | task 425 | prompt eval time =     741.86 ms /     1 tokens (  741.86 ms per token,     1.35 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 425 |        eval time =   62044.28 ms /    84 tokens (  747.52 ms per token,     1.34 tokens per second)
+ollama-1  | slot print_timing: id  0 | task 425 |    graphs reused =        503

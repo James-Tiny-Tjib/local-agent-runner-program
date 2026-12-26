@@ -1,0 +1,21 @@
+
+Testing 1,024 input tokens...
+Prompt tokens:     1,024
+Generated tokens:  128
+Prefill speed:     320.44 tok/s
+Generation speed:  30.82 tok/s
+Total wall time:   7.32s
+
+Testing 4,096 input tokens...
+Prompt tokens:     4,096
+Generated tokens:  128
+Prefill speed:     622.20 tok/s
+Generation speed:  29.30 tok/s
+Total wall time:   10.92s
+
+Testing 30,720 input tokens...
+Prompt tokens:     30,720
+Generated tokens:  128
+Prefill speed:     666.87 tok/s
+Generation speed:  30.07 tok/s
+Total wall time:   50.30s

@@ -1,0 +1,8 @@
+Cold    | Total:   3.40s | Load:   2.33s | Speed:  90.82 tok/s | Cached: 0
+Warm 1  | Total:   1.00s | Load:   0.00s | Speed:  94.42 tok/s | Cached: 15
+Warm 2  | Total:   0.99s | Load:   0.00s | Speed:  94.55 tok/s | Cached: 15
+Warm 3  | Total:   0.99s | Load:   0.00s | Speed:  93.97 tok/s | Cached: 15
+Warm 4  | Total:   0.99s | Load:   0.00s | Speed:  94.29 tok/s | Cached: 15
+Warm 5  | Total:   0.99s | Load:   0.00s | Speed:  94.21 tok/s | Cached: 15
+
+Warm median: 94.29 tok/s

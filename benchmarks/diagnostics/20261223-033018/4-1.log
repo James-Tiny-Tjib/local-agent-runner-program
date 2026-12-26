@@ -1,0 +1,17 @@
+time=2026-12-23T08:31:16.980Z level=INFO source=llama_server.go:580 msg="starting llama-server" cmd="/usr/lib/ollama/llama-server --model /root/.ollama/models/blobs/sha256-7282a1791062c250b306c8b8c97c77cd130046898d3ac4c1ab3ccaa76fa721f0 --port 46139 --host 127.0.0.1 --no-webui --offline -c 4096 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 -ngl 0 -t 16 --context-shift --keep 4"
+load_backend: loaded CPU backend from /usr/lib/ollama/libggml-cpu-alderlake.so
+cmn  common_param: system_info: n_threads = 16 (n_threads_batch = 16) / 16 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | REPACK = 1 | 
+load_tensors:          CPU model buffer size =  5369.24 MiB
+load_tensors:   CPU_REPACK model buffer size =   112.50 MiB
+llama_context: flash_attn            = auto
+llama_context:        CPU  output buffer size =     0.58 MiB
+llama_kv_cache:        CPU KV buffer size =   640.00 MiB
+sched_reserve:        CPU compute buffer size =   156.02 MiB
+sched_reserve: graph: nodes = 1409, splits = 1, input objects = 4, input tensors = 9
+cmn          init: llama threadpool init, n_threads = 16
+slot print_timing: id  0 | task 0 | prompt eval time =    4121.20 ms /    20 tokens (  206.06 ms per token,     4.85 tokens per second)
+slot print_timing: id  0 | task 0 |        eval time =   20147.60 ms /     8 tokens ( 2878.23 ms per token,     0.35 tokens per second)
+slot print_timing: id  0 | task 0 |    graphs reused =          7
+slot print_timing: id  0 | task 9 | prompt eval time =    2631.98 ms /     1 tokens ( 2631.98 ms per token,     0.38 tokens per second)
+slot print_timing: id  0 | task 9 |        eval time =   20715.74 ms /     8 tokens ( 2959.39 ms per token,     0.34 tokens per second)
+slot print_timing: id  0 | task 9 |    graphs reused =         15

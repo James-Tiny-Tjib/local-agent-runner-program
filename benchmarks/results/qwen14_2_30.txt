@@ -1,0 +1,4 @@
+Cold    | Total:  16.43s | Load:   4.03s | Speed:   7.83 tok/s | Cached: 0
+Warm 1  | Total:  11.04s | Load:   0.00s | Speed:   7.71 tok/s | Cached: 19
+Warm 2  | Total:  11.00s | Load:   0.00s | Speed:   7.73 tok/s | Cached: 19
+Warm 3  | Total:  11.05s | Load:   0.00s | Speed:   7.70 tok/s | Cached: 19
